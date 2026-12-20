@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0f172a;
+  color: #f8fafc;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.card {
+  background-color: #1e293b;
+  padding: 40px 32px;
+  border-radius: 16px;
+  max-width: 620px;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #38bdf8;
+  margin-bottom: 16px;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 6px;
+  color: #38bdf8;
+}
+
+.subtitle {
+  color: #e2e8f0;
+  font-size: 1rem;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.location {
+  color: #94a3b8;
+  font-size: 0.9rem;
+  margin-bottom: 18px;
+}
+
+.bio {
+  font-size: 0.95rem;
+  color: #cbd5e1;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.section {
+  border-top: 1px solid #334155;
+  padding-top: 20px;
+  margin-top: 20px;
+}
+
+.left-align {
+  text-align: left;
+}
+
+h2 {
+  font-size: 1.15rem;
+  color: #38bdf8;
+  margin-bottom: 12px;
+}
+
+.skills {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.skills span {
+  background-color: #0f172a;
+  color: #38bdf8;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  border: 1px solid #334155;
+}
+
+.item {
+  margin-bottom: 16px;
+}
+
+.item h3 {
+  font-size: 1rem;
+  color: #f8fafc;
+}
+
+.meta {
+  font-size: 0.85rem;
+  color: #94a3b8;
+  margin: 2px 0 6px;
+}
+
+.desc {
+  font-size: 0.9rem;
+  color: #cbd5e1;
+  line-height: 1.5;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+
+button,
+.btn-outline {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+}
+
+button {
+  background-color: #38bdf8;
+  color: #0f172a;
+  border: none;
+}
+
+button:hover {
+  background-color: #7dd3fc;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: #38bdf8;
+  border: 1px solid #38bdf8;
+}
+
+.btn-outline:hover {
+  background-color: rgba(56, 189, 248, 0.12);
+}
+
+.hidden {
+  display: none;
+}
+
+#message {
+  margin-top: 14px;
+  color: #4ade80;
+  font-size: 0.95rem;
+}
