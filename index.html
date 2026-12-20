@@ -1,81 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Maddi Tulasi | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="card">
-    <div class="profile-header">
-      <img src="photo.png.webp" alt="Maddi Tulasi" class="profile-pic">
+  <header class="hero">
+    <div class="hero-content">
+      <img src="photo.png.webp" alt="Maddi Tulasi" class="profile-photo" />
       <h1>Maddi Tulasi</h1>
-      <p class="subtitle">ECE Graduate | Former Junior Lecturer (Physics) | Aspiring Web Developer</p>
-      <p class="location">Visakhapatnam, Andhra Pradesh, India</p>
-    </div>
-
-    <p class="bio">
-      B.Tech graduate in Electronics &amp; Communication Engineering with experience as a Junior Lecturer in Physics and in administrative operations. Passionate about building a career in Banking, Business Analysis, and Administrative Operations, while also learning modern web development.
-    </p>
-
-    <div class="section">
-      <h2>Core Skills</h2>
-      <div class="skills">
-        <span>Analytical Thinking</span>
-        <span>Communication</span>
-        <span>Microsoft Office</span>
-        <span>Organization</span>
-        <span>Attention to Detail</span>
-        <span>Documentation</span>
-        <span>Problem Solving</span>
-        <span>Time Management</span>
+      <p class="subtitle">ECE Graduate • Teaching &amp; Admin Experience • Aspiring Web Developer</p>
+      <div class="contact-buttons">
+        <a href="mailto:your-email@example.com" class="btn btn-primary">Email Me</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="btn btn-secondary">LinkedIn</a>
+        <button id="contact-btn" class="btn btn-gold">Say Hello</button>
       </div>
+      <p id="hello-message" class="hello-message hidden">
+        Thanks for visiting! Feel free to email me or tap "Ask About Me" in the bottom-right corner.
+      </p>
     </div>
+  </header>
 
-    <div class="section">
-      <h2>Web Development (Beginner)</h2>
-      <div class="skills web-skills">
-        <span>HTML5</span>
-        <span>CSS3</span>
-        <span>JavaScript</span>
-        <span>VS Code</span>
-        <span>Git &amp; GitHub</span>
-        <span>Vercel</span>
-      </div>
-    </div>
+  <main class="container">
+    <section class="card">
+      <h2>About Me</h2>
+      <p>
+        I am an Electronics and Communication Engineering (ECE) graduate with experience in teaching
+        and administrative coordination. I am currently building practical projects in web development,
+        AI workflows, and automation.
+      </p>
+    </section>
 
-    <div class="section left-align">
+    <section class="card">
       <h2>Experience</h2>
       <div class="item">
-        <h3>Junior Lecturer (Physics)</h3>
-        <p class="meta">Sri Chaitanya College of Education · Apr 2024 – Jul 2026</p>
-        <p class="desc">Taught Physics to Intermediate students, prepared lesson plans and assessments, and mentored students for board examinations.</p>
+        <h3>Teaching &amp; Academic Support</h3>
+        <p>Guided students, simplified concepts clearly, and supported classroom planning and assessments.</p>
       </div>
       <div class="item">
-        <h3>Receptionist</h3>
-        <p class="meta">Sri Chaitanya College of Education · Dec 2020 – Present</p>
-        <p class="desc">Managed front office operations, handled inquiries and scheduling, maintained student records, and coordinated with faculty and staff.</p>
+        <h3>Administrative Coordination</h3>
+        <p>Managed documentation, scheduling, communication, and day-to-day office organization.</p>
       </div>
-    </div>
+    </section>
 
-    <div class="section left-align">
+    <section class="card">
       <h2>Education</h2>
       <div class="item">
-        <h3>B.Tech in Electronics &amp; Communication Engineering</h3>
-        <p class="meta">LITAM, JNTU Kakinada · 2016 – 2021</p>
+        <h3>B.Tech — Electronics &amp; Communication Engineering (ECE)</h3>
+        <p>Public-facing summary only. Certificates and transcripts are kept private.</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Core Skills</h2>
+      <ul class="skills-list">
+        <li>Communication &amp; Presentation</li>
+        <li>Teaching &amp; Mentoring</li>
+        <li>Administrative Coordination</li>
+        <li>Organization &amp; Documentation</li>
+        <li>Time Management</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Web Development (Beginner)</h2>
+      <ul class="skills-list">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript (Basics)</li>
+        <li>VS Code</li>
+        <li>GitHub &amp; Vercel</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Maddi Tulasi</p>
+  </footer>
+
+  <!-- Floating Q&A Chat Widget -->
+  <div class="chat-widget">
+    <button id="chat-toggle-btn" class="chat-toggle" aria-label="Open chat">
+      💬 Ask About Me
+    </button>
+
+    <div id="chat-window" class="chat-window hidden">
+      <div class="chat-header">
+        <span>Ask About Tulasi</span>
+        <button id="chat-close-btn" class="chat-close" aria-label="Close chat">✕</button>
+      </div>
+
+      <div id="chat-messages" class="chat-messages">
+        <div class="bot-msg">
+          Hi! I'm Tulasi's quick Q&amp;A helper. Tap a question below to learn more:
+        </div>
+      </div>
+
+      <div id="chat-options" class="chat-options">
+        <button class="chat-chip" data-topic="about">Who is Tulasi?</button>
+        <button class="chat-chip" data-topic="skills">What are her skills?</button>
+        <button class="chat-chip" data-topic="experience">Teaching &amp; admin background?</button>
+        <button class="chat-chip" data-topic="contact">How can I contact her?</button>
       </div>
     </div>
-
-    <div class="buttons">
-      <a href="mailto:madditulasi6@gmail.com" class="btn-outline">Email Me</a>
-      <a href="https://www.linkedin.com/in/maddi-tulasi-144a82419" target="_blank" class="btn-outline">LinkedIn</a>
-      <button id="contact-btn">Say Hello</button>
-    </div>
-
-    <p id="message" class="hidden">
-      Thanks for visiting! Reach me at madditulasi6@gmail.com or 7013001795.
-    </p>
   </div>
 
   <script src="script.js"></script>
